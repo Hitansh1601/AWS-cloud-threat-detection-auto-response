@@ -1,0 +1,12 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:*",
+      "Resource": "*",
+      "Note": "INTENTIONALLY INSECURE — AmazonS3FullAccess violates least privilege.
+               Used to simulate real-world IAM misconfiguration attack scenario."
+    }
+  ]
+}
